@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking | Sundarban Trails</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Sundarban Trails</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="packages.html">Packages</a>
+            <a href="booking.html">Booking</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-heading">
+            <h2>Book Your Tour</h2>
+            <p>Complete the form to plan your next adventure.</p>
+        </section>
+
+        <!-- Booking Form -->
+        <section class="booking-section">
+
+            <form id="bookingForm">
+
+                <label for="fullName">Full Name:</label>
+                <input type="text" id="fullName"
+                       name="fullName" required>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email"
+                       name="email" required>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone"
+                       name="phone" required>
+
+                <label for="travelDate">Travel Date:</label>
+                <input type="date" id="travelDate"
+                       name="travelDate" required>
+
+                <label for="travelers">Number of Travelers:</label>
+                <input type="number" id="travelers"
+                       name="travelers" min="1"
+                       value="1" required>
+
+                <label for="destination">Select Destination:</label>
+                <select id="destination" name="destination" required>
+                    <option value="">Choose Destination</option>
+                    <option value="sundarbans">Sundarbans</option>
+                    <option value="coxsbazar">Cox's Bazar</option>
+                    <option value="sylhet">Sylhet</option>
+                    <option value="bandarban">Bandarban</option>
+                </select>
+
+                <label>Select Tour Type:</label>
+
+                <div class="form-option">
+                    <input type="radio" id="standard"
+                           name="tourType" value="standard"
+                           checked>
+                    <label for="standard">Standard</label>
+                </div>
+
+                <div class="form-option">
+                    <input type="radio" id="premium"
+                           name="tourType" value="premium">
+                    <label for="premium">Premium</label>
+                </div>
+
+                <label>Add-on Services:</label>
+
+                <div class="form-option">
+                    <input type="checkbox" id="hotel"
+                           name="addons" value="hotel">
+                    <label for="hotel">Extra Hotel Service (৳2,000/person)</label>
+                </div>
+
+                <div class="form-option">
+                    <input type="checkbox" id="guide"
+                           name="addons" value="guide">
+                    <label for="guide">Personal Guide (৳1,000/person)</label>
+                </div>
+
+                <label for="notes">Additional Notes:</label>
+                <textarea id="notes" name="notes"
+                          rows="4"></textarea>
+
+                <!-- Cost Estimate -->
+                <div class="cost-estimate">
+                    <h2>Estimated Cost</h2>
+
+                    <p>Subtotal: ৳<span id="subtotal">8000</span></p>
+                    <p>Discount: ৳<span id="discount">0</span></p>
+                    <h3>Total: ৳<span id="totalCost">8000</span></h3>
+
+                    <p id="groupMessage">
+                        A 10% group discount is available
+                        for 5 or more travelers.
+                    </p>
+                </div>
+
+                <button type="submit" class="btn">
+                    Submit Booking
+                </button>
+
+                <button type="reset" class="reset-btn">
+                    Reset Form
+                </button>
+
+                <p id="bookingMessage" role="status"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sundarban Trails. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

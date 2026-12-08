@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations | Sundarban Trails</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Sundarban Trails</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="packages.html">Packages</a>
+            <a href="booking.html">Booking</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-heading">
+            <h2>Explore Our Destinations</h2>
+            <p>Discover the beautiful places of Bangladesh.</p>
+        </section>
+
+        <!-- Destination Filters -->
+        <section class="filters">
+
+            <h2>Find Your Destination</h2>
+
+            <label for="regionFilter">Select Region:</label>
+            <select id="regionFilter">
+                <option value="all">All Regions</option>
+                <option value="south">Southern Region</option>
+                <option value="northeast">Northeastern Region</option>
+                <option value="southeast">Southeastern Region</option>
+            </select>
+
+            <label for="typeFilter">Select Tour Type:</label>
+            <select id="typeFilter">
+                <option value="all">All Tour Types</option>
+                <option value="beach">Beach</option>
+                <option value="nature">Nature</option>
+                <option value="adventure">Adventure</option>
+            </select>
+
+            <label for="priceFilter">Maximum Price:</label>
+            <select id="priceFilter">
+                <option value="all">Any Price</option>
+                <option value="5000">Up to ৳5,000</option>
+                <option value="8000">Up to ৳8,000</option>
+                <option value="10000">Up to ৳10,000</option>
+            </select>
+
+        </section>
+
+        <!-- Destination Cards -->
+        <section class="destination-container">
+
+            <article class="destination-card"
+                data-region="south"
+                data-type="nature"
+                data-price="8000">
+
+                <img src="images/sundarban.jpg"
+                     alt="Sundarbans forest">
+
+                <h3>Sundarbans</h3>
+                <p>Region: Southern Bangladesh</p>
+                <p>Type: Nature</p>
+                <p>Price: ৳10,000 per person</p>
+
+                <a href="destination-details.html"
+                   class="btn">View Details</a>
+            </article>
+
+            <article class="destination-card"
+                data-region="south"
+                data-type="beach"
+                data-price="5000">
+
+                <img src="images/coxsbazar.jpg"
+                     alt="Cox's Bazar beach">
+
+                <h3>Cox's Bazar</h3>
+                <p>Region: Southern Bangladesh</p>
+                <p>Type: Beach</p>
+                <p>Price: ৳8,000 per person</p>
+
+                <a href="destination-details.html"
+                   class="btn">View Details</a>
+            </article>
+
+            <article class="destination-card"
+                data-region="northeast"
+                data-type="nature"
+                data-price="6000">
+
+                <img src="images/sylhet.jpg"
+                     alt="Sylhet tea garden">
+
+                <h3>Sylhet</h3>
+                <p>Region: Northeastern Bangladesh</p>
+                <p>Type: Nature</p>
+                <p>Price: ৳6,000 per person</p>
+
+                <a href="destination-details.html"
+                   class="btn">View Details</a>
+            </article>
+
+            <article class="destination-card"
+                data-region="southeast"
+                data-type="adventure"
+                data-price="10000">
+
+                <img src="images/bandarban.jpg"
+                     alt="Bandarban green hills">
+
+                <h3>Bandarban</h3>
+                <p>Region: Southeastern Bangladesh</p>
+                <p>Type: Adventure</p>
+                <p>Price: ৳8,000 per person</p>
+
+                <a href="destination-details.html"
+                   class="btn">View Details</a>
+            </article>
+
+        </section>
+
+        <p id="noResults" hidden>
+            No destinations found. Please change your filters.
+        </p>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sundarban Trails. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
